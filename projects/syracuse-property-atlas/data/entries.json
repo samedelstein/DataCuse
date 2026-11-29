@@ -1,5 +1,210 @@
 [
   {
+    "address": "1314 Carbon St Rear",
+    "ai_analysis": {
+      "available": false,
+      "failures": [
+        {
+          "note": "Gemini vision request failed: Remote end closed connection without response",
+          "provider": "gemini:gemini-3.5-flash"
+        },
+        {
+          "note": "Gemini vision request failed: <urlopen error [Errno 11001] getaddrinfo failed>",
+          "provider": "gemini:gemini-2.5-flash"
+        },
+        {
+          "note": "Ollama vision request failed: timed out",
+          "provider": "ollama:llava:latest"
+        }
+      ],
+      "note": "All vision providers failed."
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1686",
+        "Median gross rent": "146700",
+        "Median household income": "51848",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "28.1",
+        "Renter-occupied share": "50.1",
+        "Total population": "3511",
+        "Vacancy rate": "14.7"
+      },
+      "name": "Census Tract 2; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000200",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Rental registry: 1 matching record",
+      "Code violations: 4 matching records"
+    ],
+    "id": 1147,
+    "image": "images/parcel-001147.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 76879,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.072805023711375,
+    "lon": -76.16435221636355,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.07281215,
+          "Longitude": -76.16438118,
+          "Neighborhood": "Washington Square",
+          "ObjectId": 66782,
+          "SBL": "002.-05-25.0",
+          "Vacant": null,
+          "complaint_address": "1314 Carbon St Rear",
+          "complaint_number": "2026-01853",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1776092361000,
+          "inspector_id": 1222,
+          "issued_to": "Tania Marie Negron-Fuentes",
+          "issued_to_address": "2 Saint Casmir St ",
+          "issued_to_city": "Boston",
+          "issued_to_zip": "02127",
+          "open_date": 1774258115460,
+          "status_date": 1774915200000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-72 (e) -Trash & Debris",
+          "violation_date": 1774278114103,
+          "violation_id": 214743,
+          "violation_number": "2026-04237"
+        },
+        {
+          "Latitude": 43.07281215,
+          "Longitude": -76.16438118,
+          "Neighborhood": "Washington Square",
+          "ObjectId": 66783,
+          "SBL": "002.-05-25.0",
+          "Vacant": null,
+          "complaint_address": "1314 Carbon St Rear",
+          "complaint_number": "2026-01853",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1776092361000,
+          "inspector_id": 1222,
+          "issued_to": "Tania Marie Negron-Fuentes",
+          "issued_to_address": "2 Saint Casmir St ",
+          "issued_to_city": "Boston",
+          "issued_to_zip": "02127",
+          "open_date": 1774258115460,
+          "status_date": 1774915200000,
+          "status_type_name": "Closed",
+          "violation": "2025 PMCNYS - Section 305.3 - Interior Surfaces",
+          "violation_date": 1774278065523,
+          "violation_id": 214742,
+          "violation_number": "2026-04236"
+        },
+        {
+          "Latitude": 43.07281215,
+          "Longitude": -76.16438118,
+          "Neighborhood": "Washington Square",
+          "ObjectId": 66784,
+          "SBL": "002.-05-25.0",
+          "Vacant": null,
+          "complaint_address": "1314 Carbon St Rear",
+          "complaint_number": "2026-01853",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1776092361000,
+          "inspector_id": 1222,
+          "issued_to": "Tania Marie Negron-Fuentes",
+          "issued_to_address": "2 Saint Casmir St ",
+          "issued_to_city": "Boston",
+          "issued_to_zip": "02127",
+          "open_date": 1774258115460,
+          "status_date": 1774915200000,
+          "status_type_name": "Closed",
+          "violation": "2025 PMCNYS - Section 304.13 - Window, Skylight and Door Frames",
+          "violation_date": 1774277961143,
+          "violation_id": 214741,
+          "violation_number": "2026-04235"
+        },
+        {
+          "Latitude": 43.07281215,
+          "Longitude": -76.16438118,
+          "Neighborhood": "Washington Square",
+          "ObjectId": 66785,
+          "SBL": "002.-05-25.0",
+          "Vacant": null,
+          "complaint_address": "1314 Carbon St Rear",
+          "complaint_number": "2023-07531",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1700646771000,
+          "inspector_id": 981,
+          "issued_to": "Nicholas Pistillo",
+          "issued_to_address": "139 Washington Sq ",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1698832307963,
+          "status_date": 1721692800000,
+          "status_type_name": "Closed",
+          "violation": "SPCC-Sec. 27-133 Registration",
+          "violation_date": 1698832371487,
+          "violation_id": 166402,
+          "violation_number": "2023-18766"
+        }
+      ],
+      "rental_registry": [
+        {
+          "Latitude": 43.07281215,
+          "Longitude": -76.16438118,
+          "NeedsRR": "Yes",
+          "ObjectId": 9,
+          "PropertyAddress": "1314 Carbon St Rear",
+          "RR_app_received": 1773100800000,
+          "RR_contact_name": "Tania Marie Negron-Fuentes",
+          "RR_ext_insp_fail": null,
+          "RR_ext_insp_pass": 1774915200000,
+          "RR_int_insp_fail": null,
+          "RR_int_insp_pass": 1774915200000,
+          "RRisValid": "Yes",
+          "SBL": "002.-05-25.0",
+          "SHAPE": null,
+          "completion_date": 1775520000000,
+          "completion_type_name": "Rental Registry Card Issued",
+          "inspect_period": 1774224000000,
+          "pc_owner": "NF Property Holdings LLC",
+          "valid_until": 1870214400000,
+          "zip": 13208
+        }
+      ],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-11-25T18:00:19+00:00",
+      "rental_registry": "2026-11-25T18:00:19+00:00",
+      "unfit_properties": "2026-11-25T18:00:19+00:00",
+      "vacant_properties": "2026-11-25T18:00:19+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-11-29T06:24:39+00:00",
+      "error": "overpass-api.de: HTTP Error 406: Not Acceptable; overpass.private.coffee: The read operation timed out",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "002-05-250",
+    "published_at": "2026-11-29T06:26:11+00:00",
+    "review_reasons": [
+      "AI analysis unavailable"
+    ],
+    "title": "1314 Carbon St Rear"
+  },
+  {
     "address": "110 Murray Ave",
     "ai_analysis": {
       "available": true,
