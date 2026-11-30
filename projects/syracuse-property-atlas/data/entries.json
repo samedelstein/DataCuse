@@ -1,5 +1,138 @@
 [
   {
+    "address": "102 Ross Pk & Butternut St",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "The image is dated 2020, so current conditions may vary.",
+        "No plainly visible adverse conditions were observed that would suggest an unrecorded code violation, despite one existing record."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "fair",
+        "roof": "fair",
+        "siding_or_facade": "fair",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "fair",
+        "yard_or_lot": "good"
+      },
+      "confidence": "high",
+      "fallback_failures": [
+        {
+          "note": "Gemini vision request failed: HTTP Error 503: Service Unavailable",
+          "provider": "gemini:gemini-3.5-flash"
+        }
+      ],
+      "fallback_from": [
+        "gemini:gemini-3.5-flash"
+      ],
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "two_family",
+      "provider": "gemini:gemini-2.5-flash",
+      "summary": "The property appears to be a two-story dwelling with light blue siding on the upper level and a brick facade on the lower level, featuring two distinct entry doors and two garage doors.",
+      "visible_conditions": [
+        "The upper level of the structure is clad in light blue siding with white trim around windows and dark shutters.",
+        "The lower level features a brick facade with two white garage doors and two white entry doors.",
+        "The roof is visible and appears to be a dark shingle material.",
+        "An asphalt driveway leads from the street to the garage doors and entryways.",
+        "The yard includes a maintained lawn and some deciduous trees, one with reddish foliage.",
+        "A sidewalk runs along the front of the property."
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1534",
+        "Median gross rent": "130600",
+        "Median household income": "66250",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "27.6",
+        "Renter-occupied share": "71.7",
+        "Total population": "4042",
+        "Vacancy rate": "4.6"
+      },
+      "name": "Census Tract 4; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000400",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Code violations: 1 matching record"
+    ],
+    "id": 1151,
+    "image": "images/parcel-001151.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 68163,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.07454527697137,
+    "lon": -76.14271999030505,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.07449872,
+          "Longitude": -76.14273048,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 152387,
+          "SBL": "005.-03-42.0",
+          "Vacant": null,
+          "complaint_address": "102 Ross Pk & Butternut St",
+          "complaint_number": "2020-07497",
+          "complaint_type_name": "Overgrowth: Private, Occ",
+          "complaint_zip": 13208,
+          "comply_by_date": 1589760000000,
+          "inspector_id": 814,
+          "issued_to": "Marianne Dolly",
+          "issued_to_address": "102 Ross Park ",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1588723200000,
+          "status_date": 1588859284000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-72 (f) - Overgrowth",
+          "violation_date": 1588859284000,
+          "violation_id": 93682,
+          "violation_number": "97420"
+        }
+      ],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-11-25T18:00:19+00:00",
+      "rental_registry": "2026-11-25T18:00:19+00:00",
+      "unfit_properties": "2026-11-25T18:00:19+00:00",
+      "vacant_properties": "2026-11-25T18:00:19+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-11-30T18:38:38+00:00",
+      "error": "overpass-api.de: HTTP Error 406: Not Acceptable; overpass.private.coffee: The read operation timed out",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "005-03-420",
+    "published_at": "2026-11-30T18:40:09+00:00",
+    "review_reasons": [],
+    "title": "102 Ross Pk & Butternut St"
+  },
+  {
     "address": "406 Hiawatha Blvd E",
     "ai_analysis": {
       "available": true,
