@@ -1,5 +1,104 @@
 [
   {
+    "address": "426 Hiawatha Blvd E",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "The camera angle primarily captures a parking lot and street foreground rather than a close view of the target property structure.",
+        "Distance from the background building prevents detailed inspection of facade, windows, or roof condition.",
+        "Parcel boundary alignment relative to the parking lot and distant structure is uncertain from this image."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "not_visible",
+        "roof": "unclear",
+        "siding_or_facade": "fair",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "unclear",
+        "yard_or_lot": "fair"
+      },
+      "confidence": "low",
+      "image_annotations": [],
+      "needs_human_review": true,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "unclear",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "The street-level view shows a paved parking lot containing several vehicles, with a blue multi-story building visible in the background.",
+      "visible_conditions": [
+        "Foreground view dominated by a paved/gravel parking lot area with multiple parked vehicles.",
+        "A street sign indicating 'NO STOPPING ANY TIME' is visible in the left foreground.",
+        "A blue multi-story structure with painted siding and light-colored window trims is visible in the background.",
+        "Surrounding area includes mature trees and additional adjacent parking spaces."
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1686",
+        "Median gross rent": "146700",
+        "Median household income": "51848",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "28.1",
+        "Renter-occupied share": "50.1",
+        "Total population": "3511",
+        "Vacancy rate": "14.7"
+      },
+      "name": "Census Tract 2; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000200",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Needs human review"
+    ],
+    "id": 1164,
+    "image": "images/parcel-001164.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 40362,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.074660192964764,
+    "lon": -76.1631825535156,
+    "open_data": {
+      "code_violations": [],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-02T18:02:44+00:00",
+      "rental_registry": "2026-12-02T18:02:44+00:00",
+      "unfit_properties": "2026-12-02T18:02:44+00:00",
+      "vacant_properties": "2026-12-02T18:02:44+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-04T20:38:14+00:00",
+      "error": "overpass-api.de: HTTP Error 406: Not Acceptable; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "002-06-060",
+    "published_at": "2026-12-04T20:38:46+00:00",
+    "review_reasons": [
+      "AI requested human review"
+    ],
+    "title": "426 Hiawatha Blvd E"
+  },
+  {
     "address": "319 Burdick Ave",
     "ai_analysis": {
       "available": true,
