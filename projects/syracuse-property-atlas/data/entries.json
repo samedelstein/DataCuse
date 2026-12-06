@@ -1,5 +1,202 @@
 [
   {
+    "address": "132 Ross Pk",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "Assessment is limited to the front exterior visible from the street",
+        "Small trees partially block full view of the front facade"
+      ],
+      "condition_scores": {
+        "porch_or_entry": "fair",
+        "roof": "fair",
+        "siding_or_facade": "fair",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "fair",
+        "yard_or_lot": "good"
+      },
+      "confidence": "high",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "two_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "A two-story residential building with light-colored siding, front entryway steps, and a mowed lawn visible from the street.",
+      "visible_conditions": [
+        "Two-story residential building with light-colored siding that appears intact",
+        "Gabled roof with asphalt shingles visible from street view",
+        "Front entry steps leading to a porch or enclosed entrance",
+        "Maintained front lawn with small trees and shrubs",
+        "Standard household trash and recycling bins located near the front walkway"
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1534",
+        "Median gross rent": "130600",
+        "Median household income": "66250",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "27.6",
+        "Renter-occupied share": "71.7",
+        "Total population": "4042",
+        "Vacancy rate": "4.6"
+      },
+      "name": "Census Tract 4; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000400",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Rental registry: 1 matching record",
+      "Code violations: 3 matching records"
+    ],
+    "id": 1168,
+    "image": "images/parcel-001168.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 96732,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.075005674245965,
+    "lon": -76.14338494679184,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.07494255,
+          "Longitude": -76.14344029,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 101686,
+          "SBL": "005.-03-48.0",
+          "Vacant": null,
+          "complaint_address": "132 Ross Pk",
+          "complaint_number": "2025-05171",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1750673652000,
+          "inspector_id": 1221,
+          "issued_to": "Sean Eppolito",
+          "issued_to_address": "3218 Isle of Pines",
+          "issued_to_city": "Baldwinsville",
+          "issued_to_zip": "13027",
+          "open_date": 1749203854773,
+          "status_date": 1751932800000,
+          "status_type_name": "Closed",
+          "violation": "2020 PMCNYS- Section 705.1 - Carbon monoxide alarms and detectors",
+          "violation_date": 1749204852780,
+          "violation_id": 199241,
+          "violation_number": "2025-10757"
+        },
+        {
+          "Latitude": 43.07494255,
+          "Longitude": -76.14344029,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 101687,
+          "SBL": "005.-03-48.0",
+          "Vacant": null,
+          "complaint_address": "132 Ross Pk",
+          "complaint_number": "2025-05171",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1750672998000,
+          "inspector_id": 1221,
+          "issued_to": "Sean Eppolito",
+          "issued_to_address": "3218 Isle of Pines",
+          "issued_to_city": "Baldwinsville",
+          "issued_to_zip": "13027",
+          "open_date": 1749203854773,
+          "status_date": 1751932800000,
+          "status_type_name": "Closed",
+          "violation": "2020 PMCNYS - Section 305.3 - interior surfaces",
+          "violation_date": 1749204471493,
+          "violation_id": 199240,
+          "violation_number": "2025-10756"
+        },
+        {
+          "Latitude": 43.07494255,
+          "Longitude": -76.14344029,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 101688,
+          "SBL": "005.-03-48.0",
+          "Vacant": null,
+          "complaint_address": "132 Ross Pk",
+          "complaint_number": "2025-05171",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1750672998000,
+          "inspector_id": 1221,
+          "issued_to": "Sean Eppolito",
+          "issued_to_address": "3218 Isle of Pines",
+          "issued_to_city": "Baldwinsville",
+          "issued_to_zip": "13027",
+          "open_date": 1749203854773,
+          "status_date": 1751932800000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-57 (a) (16)  - Receptacle Outlet/Switch Lacks Cover",
+          "violation_date": 1749204198753,
+          "violation_id": 199239,
+          "violation_number": "2025-10755"
+        }
+      ],
+      "rental_registry": [
+        {
+          "Latitude": 43.07494255,
+          "Longitude": -76.14344029,
+          "NeedsRR": "Yes",
+          "ObjectId": 435,
+          "PropertyAddress": "132 Ross Pk",
+          "RR_app_received": 1748822400000,
+          "RR_contact_name": "Sean Eppolito",
+          "RR_ext_insp_fail": null,
+          "RR_ext_insp_pass": 1751932800000,
+          "RR_int_insp_fail": null,
+          "RR_int_insp_pass": 1751932800000,
+          "RRisValid": "Yes",
+          "SBL": "005.-03-48.0",
+          "SHAPE": null,
+          "completion_date": 1752537600000,
+          "completion_type_name": "Rental Registry Card Issued",
+          "inspect_period": 1751932800000,
+          "pc_owner": "Sean Eppolito",
+          "valid_until": 1847232000000,
+          "zip": 13208
+        }
+      ],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-02T18:02:44+00:00",
+      "rental_registry": "2026-12-02T18:02:44+00:00",
+      "unfit_properties": "2026-12-02T18:02:44+00:00",
+      "vacant_properties": "2026-12-02T18:02:44+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-06T17:02:56+00:00",
+      "error": "overpass-api.de: HTTP Error 406: Not Acceptable; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "005-03-480",
+    "published_at": "2026-12-06T17:03:27+00:00",
+    "review_reasons": [],
+    "title": "132 Ross Pk"
+  },
+  {
     "address": "1619 First North St & Hiawatha",
     "ai_analysis": {
       "available": true,
