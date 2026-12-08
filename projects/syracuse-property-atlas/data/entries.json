@@ -1,5 +1,98 @@
 [
   {
+    "address": "136 Ross Pk",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "Foreground tree branches partially obstruct the view of the main facade.",
+        "Exact property boundary lines cannot be verified from a street-level image alone."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "fair",
+        "roof": "fair",
+        "siding_or_facade": "fair",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "fair",
+        "yard_or_lot": "fair"
+      },
+      "confidence": "medium",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "single_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "A street-level view shows a light-sided residential structure with front entry steps and a lawn with autumn foliage.",
+      "visible_conditions": [
+        "Light exterior siding appears intact across visible wall sections.",
+        "Front entry steps and porch area appear structurally intact.",
+        "Front yard contains seasonal leaf drop, grass, and ornamental plantings."
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1534",
+        "Median gross rent": "130600",
+        "Median household income": "66250",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "27.6",
+        "Renter-occupied share": "71.7",
+        "Total population": "4042",
+        "Vacancy rate": "4.6"
+      },
+      "name": "Census Tract 4; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000400",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [],
+    "id": 1171,
+    "image": "images/parcel-001171.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 98324,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.07508226493302,
+    "lon": -76.14352601492628,
+    "open_data": {
+      "code_violations": [],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-02T18:02:44+00:00",
+      "rental_registry": "2026-12-02T18:02:44+00:00",
+      "unfit_properties": "2026-12-02T18:02:44+00:00",
+      "vacant_properties": "2026-12-02T18:02:44+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-08T21:29:23+00:00",
+      "error": "overpass-api.de: Missing elements in Overpass response; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "005-03-490",
+    "published_at": "2026-12-08T21:29:28+00:00",
+    "review_reasons": [],
+    "title": "136 Ross Pk"
+  },
+  {
     "address": "1615 First North St",
     "ai_analysis": {
       "available": true,
