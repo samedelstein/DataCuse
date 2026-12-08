@@ -1,5 +1,156 @@
 [
   {
+    "address": "1615 First North St",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "Distance and street-level angle limit close inspection of the building facade, side walls, rear, and roof detail.",
+        "Known code violations are recorded but specific violations are not clearly distinguishable from this wide-angle street view."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "good",
+        "roof": "fair",
+        "siding_or_facade": "good",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "good",
+        "yard_or_lot": "fair"
+      },
+      "confidence": "medium",
+      "image_annotations": [],
+      "needs_human_review": true,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "two_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "A blue multi-story residential structure appears intact from a street-level view, situated alongside a gravel parking area with parked vehicles.",
+      "visible_conditions": [
+        "Blue siding appears intact from distance.",
+        "Asphalt shingle roof visible and intact.",
+        "Covered front porch with white railings present.",
+        "Maintained lawn area on the left side of the structure.",
+        "Gravel parking lot area adjacent to the residence with multiple parked cars."
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1686",
+        "Median gross rent": "146700",
+        "Median household income": "51848",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "28.1",
+        "Renter-occupied share": "50.1",
+        "Total population": "3511",
+        "Vacancy rate": "14.7"
+      },
+      "name": "Census Tract 2; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000200",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Code violations: 2 matching records",
+      "Needs human review"
+    ],
+    "id": 1170,
+    "image": "images/parcel-001170.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 72379,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.074755258819565,
+    "lon": -76.16293551959,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.07473582,
+          "Longitude": -76.16295835,
+          "Neighborhood": "Washington Square",
+          "ObjectId": 154852,
+          "SBL": "002.-06-08.0",
+          "Vacant": null,
+          "complaint_address": "1615 First North St",
+          "complaint_number": "V2018-0248",
+          "complaint_type_name": "Vacant House",
+          "complaint_zip": 13208,
+          "comply_by_date": 1531750842000,
+          "inspector_id": 253,
+          "issued_to": "Kathleen Pfohl",
+          "issued_to_address": "1615 1st North St ",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208-1129",
+          "open_date": 1529936369557,
+          "status_date": 1549584000000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-31 (c) Structural members",
+          "violation_date": 1529936442683,
+          "violation_id": 76587,
+          "violation_number": "80246"
+        },
+        {
+          "Latitude": 43.07473582,
+          "Longitude": -76.16295835,
+          "Neighborhood": "Washington Square",
+          "ObjectId": 154854,
+          "SBL": "002.-06-08.0",
+          "Vacant": null,
+          "complaint_address": "1615 First North St",
+          "complaint_number": "V2018-0248",
+          "complaint_type_name": "Vacant House",
+          "complaint_zip": 13208,
+          "comply_by_date": 1531750842000,
+          "inspector_id": 253,
+          "issued_to": "Kathleen Pfohl",
+          "issued_to_address": "1615 1st North St ",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208-1129",
+          "open_date": 1529936369557,
+          "status_date": 1549584000000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-32 (d) Protective coating for wood surfaces",
+          "violation_date": 1529936442683,
+          "violation_id": 76588,
+          "violation_number": "80247"
+        }
+      ],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-02T18:02:44+00:00",
+      "rental_registry": "2026-12-02T18:02:44+00:00",
+      "unfit_properties": "2026-12-02T18:02:44+00:00",
+      "vacant_properties": "2026-12-02T18:02:44+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-08T00:11:08+00:00",
+      "error": "overpass-api.de: HTTP Error 406: Not Acceptable; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "002-06-080",
+    "published_at": "2026-12-08T02:21:12+00:00",
+    "review_reasons": [
+      "AI requested human review"
+    ],
+    "title": "1615 First North St"
+  },
+  {
     "address": "311 Burdick Ave",
     "ai_analysis": {
       "available": true,
