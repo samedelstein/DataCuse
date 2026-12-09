@@ -1,5 +1,110 @@
 [
   {
+    "address": "140 Ross Pk",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "The view is heavily obstructed by a large vehicle in the foreground.",
+        "A large tree further obscures the property structure and details."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "not_visible",
+        "roof": "not_visible",
+        "siding_or_facade": "not_visible",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "unclear",
+        "windows_doors": "not_visible",
+        "yard_or_lot": "unclear"
+      },
+      "confidence": "low",
+      "fallback_failures": [
+        {
+          "note": "Gemini vision request failed: HTTP Error 503: Service Unavailable",
+          "provider": "gemini:gemini-3.5-flash"
+        }
+      ],
+      "fallback_from": [
+        "gemini:gemini-3.5-flash"
+      ],
+      "image_annotations": [],
+      "needs_human_review": true,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "unclear",
+      "provider": "gemini:gemini-2.5-flash",
+      "summary": "The view of the property is largely obstructed by a large white van parked in the foreground and a large tree, limiting the visibility of exterior conditions.",
+      "visible_conditions": [
+        "Large white van heavily obstructing the view of the property",
+        "Large mature tree with green and yellow foliage covering the upper view"
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "unclear",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1534",
+        "Median gross rent": "130600",
+        "Median household income": "66250",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "27.6",
+        "Renter-occupied share": "71.7",
+        "Total population": "4042",
+        "Vacancy rate": "4.6"
+      },
+      "name": "Census Tract 4; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000400",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Needs human review"
+    ],
+    "id": 1175,
+    "image": "images/parcel-001175.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 106063,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.075162599397885,
+    "lon": -76.14364217382055,
+    "open_data": {
+      "code_violations": [],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-09T21:56:28+00:00",
+      "rental_registry": "2026-12-09T21:56:28+00:00",
+      "unfit_properties": "2026-12-09T21:56:28+00:00",
+      "vacant_properties": "2026-12-09T21:56:28+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-09T21:59:22+00:00",
+      "error": "overpass-api.de: Missing elements in Overpass response; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "005-03-500",
+    "published_at": "2026-12-09T21:59:24+00:00",
+    "review_reasons": [
+      "AI requested human review"
+    ],
+    "title": "140 Ross Pk"
+  },
+  {
     "address": "1613 First North St",
     "ai_analysis": {
       "available": true,
