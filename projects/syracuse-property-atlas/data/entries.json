@@ -1,5 +1,98 @@
 [
   {
+    "address": "1613 First North St",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "Assessment is limited to visible street-level perspectives; upper roof lines and rear elevation are partially obscured."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "good",
+        "roof": "fair",
+        "siding_or_facade": "good",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "good",
+        "yard_or_lot": "good"
+      },
+      "confidence": "high",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "single_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "A street-level view of a blue two-story residential structure with a paved driveway, wooden fencing, and maintained front lawn areas.",
+      "visible_conditions": [
+        "Blue siding on the main residential structure appears intact and well-maintained.",
+        "Front porch and entry steps are visible and structurally intact.",
+        "Lawn and surrounding vegetation appear mowed and maintained.",
+        "Household waste and recycling bins are neatly aligned along the wooden privacy fence."
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1686",
+        "Median gross rent": "146700",
+        "Median household income": "51848",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "28.1",
+        "Renter-occupied share": "50.1",
+        "Total population": "3511",
+        "Vacancy rate": "14.7"
+      },
+      "name": "Census Tract 2; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000200",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [],
+    "id": 1174,
+    "image": "images/parcel-001174.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 98575,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.0745821586908,
+    "lon": -76.16285561233965,
+    "open_data": {
+      "code_violations": [],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-02T18:02:44+00:00",
+      "rental_registry": "2026-12-02T18:02:44+00:00",
+      "unfit_properties": "2026-12-02T18:02:44+00:00",
+      "vacant_properties": "2026-12-02T18:02:44+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-09T00:02:52+00:00",
+      "error": "overpass-api.de: Missing elements in Overpass response; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "002-06-090",
+    "published_at": "2026-12-09T00:02:53+00:00",
+    "review_reasons": [],
+    "title": "1613 First North St"
+  },
+  {
     "address": "305 Burdick Ave & Arnts Pl",
     "ai_analysis": {
       "available": true,
