@@ -1,5 +1,176 @@
 [
   {
+    "address": "519 Wolf St & First North St",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "Assessment limited to the visible front exterior from street view."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "fair",
+        "roof": "fair",
+        "siding_or_facade": "fair",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "good",
+        "yard_or_lot": "good"
+      },
+      "confidence": "high",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "two_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "The image shows a two-story residential structure with light-colored siding, an attached garage building, intact windows, and a maintained front lawn.",
+      "visible_conditions": [
+        "Two-story main building with contrasting upper and lower siding colors",
+        "Attached multi-bay garage structure on the right",
+        "Intact windows and entry doors with steps",
+        "Trash and recycling containers stored near an entry doorway",
+        "Maintained front grass lawn"
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1686",
+        "Median gross rent": "146700",
+        "Median household income": "51848",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "28.1",
+        "Renter-occupied share": "50.1",
+        "Total population": "3511",
+        "Vacancy rate": "14.7"
+      },
+      "name": "Census Tract 2; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000200",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Rental registry: 1 matching record",
+      "Code violations: 2 matching records"
+    ],
+    "id": 1182,
+    "image": "images/parcel-001182.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 79312,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.074481821682056,
+    "lon": -76.16214982184374,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.07448097,
+          "Longitude": -76.16219292,
+          "Neighborhood": "Washington Square",
+          "ObjectId": 102832,
+          "SBL": "002.-06-12.0",
+          "Vacant": null,
+          "complaint_address": "519 Wolf St & First North St",
+          "complaint_number": "2025-04677",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1749721199000,
+          "inspector_id": 1221,
+          "issued_to": "Lam Nguyen",
+          "issued_to_address": "102 Kettle Rd ",
+          "issued_to_city": "Liverpool",
+          "issued_to_zip": "13088",
+          "open_date": 1748425155293,
+          "status_date": 1757289600000,
+          "status_type_name": "Closed",
+          "violation": "SPCC-Sec. 27-133 Registration",
+          "violation_date": 1748425199670,
+          "violation_id": 198447,
+          "violation_number": "2025-09960"
+        },
+        {
+          "Latitude": 43.07448097,
+          "Longitude": -76.16219292,
+          "Neighborhood": "Washington Square",
+          "ObjectId": 102837,
+          "SBL": "002.-06-12.0",
+          "Vacant": null,
+          "complaint_address": "519 Wolf St & First North St",
+          "complaint_number": "2024-02408",
+          "complaint_type_name": "Complaint Reqst - General",
+          "complaint_zip": 13208,
+          "comply_by_date": 1713951025000,
+          "inspector_id": 1174,
+          "issued_to": "Lam Nguyen",
+          "issued_to_address": "519 Wolf St Apt #1",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1713432535970,
+          "status_date": 1726790400000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-72 (e) -Trash & Debris",
+          "violation_date": 1713346225000,
+          "violation_id": 174117,
+          "violation_number": "2024-05152"
+        }
+      ],
+      "rental_registry": [
+        {
+          "Latitude": 43.07448097,
+          "Longitude": -76.16219292,
+          "NeedsRR": "Yes",
+          "ObjectId": 512,
+          "PropertyAddress": "519 Wolf St & First North St",
+          "RR_app_received": 1749513600000,
+          "RR_contact_name": "Lam Nguyen",
+          "RR_ext_insp_fail": null,
+          "RR_ext_insp_pass": 1757289600000,
+          "RR_int_insp_fail": null,
+          "RR_int_insp_pass": 1757289600000,
+          "RRisValid": "Yes",
+          "SBL": "002.-06-12.0",
+          "SHAPE": null,
+          "completion_date": 1757548800000,
+          "completion_type_name": "Rental Registry Card Issued",
+          "inspect_period": 1757289600000,
+          "pc_owner": "Lam Nguyen",
+          "valid_until": 1852243200000,
+          "zip": 13208
+        }
+      ],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-09T21:56:28+00:00",
+      "rental_registry": "2026-12-09T21:56:28+00:00",
+      "unfit_properties": "2026-12-09T21:56:28+00:00",
+      "vacant_properties": "2026-12-09T21:56:28+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-11T20:02:52+00:00",
+      "error": "overpass-api.de: Missing elements in Overpass response; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "002-06-120",
+    "published_at": "2026-12-11T20:02:53+00:00",
+    "review_reasons": [],
+    "title": "519 Wolf St & First North St"
+  },
+  {
     "address": "150 Ross Pk",
     "ai_analysis": {
       "available": true,
