@@ -1,5 +1,151 @@
 [
   {
+    "address": "113 Arnts Pl",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "A foreground vehicle and utility pole partially obscure the direct view of the main home exterior.",
+        "Distance from the camera limits full visual inspection of all building elevations."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "unclear",
+        "roof": "fair",
+        "siding_or_facade": "good",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "good",
+        "yard_or_lot": "good"
+      },
+      "confidence": "medium",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "single_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "The image shows a single-family residential structure and detached garage featuring light siding, a paved driveway, wooden fencing, and a well-maintained lawn.",
+      "visible_conditions": [
+        "Light-colored siding on primary residence and accessory garage structure",
+        "Paved driveway and neatly maintained grass lawn",
+        "Wooden privacy fencing enclosing portion of the property",
+        "Standard waste and recycling bins positioned along the fence line"
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1686",
+        "Median gross rent": "146700",
+        "Median household income": "51848",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "28.1",
+        "Renter-occupied share": "50.1",
+        "Total population": "3511",
+        "Vacancy rate": "14.7"
+      },
+      "name": "Census Tract 2; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000200",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Rental registry: 1 matching record",
+      "Code violations: 1 matching record"
+    ],
+    "id": 1183,
+    "image": "images/parcel-001183.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 91140,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.076537214118396,
+    "lon": -76.15585476794529,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.07649777,
+          "Longitude": -76.1558435,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 146859,
+          "SBL": "003.-21-18.0",
+          "Vacant": null,
+          "complaint_address": "113 Arnts Pl",
+          "complaint_number": "2022-02445",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1650554654000,
+          "inspector_id": 910,
+          "issued_to": "Saw Eh Soe Soe",
+          "issued_to_address": "303 Carbon St",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1648740170350,
+          "status_date": 1651622400000,
+          "status_type_name": "Closed",
+          "violation": "SPCC-Sec. 27-133 Registration",
+          "violation_date": 1648740254430,
+          "violation_id": 129670,
+          "violation_number": "2022-05258"
+        }
+      ],
+      "rental_registry": [
+        {
+          "Latitude": 43.07649777,
+          "Longitude": -76.1558435,
+          "NeedsRR": "Yes",
+          "ObjectId": 776,
+          "PropertyAddress": "113 Arnts Pl",
+          "RR_app_received": 1647820800000,
+          "RR_contact_name": "Saw Eh Soe Soe",
+          "RR_ext_insp_fail": null,
+          "RR_ext_insp_pass": 1651536000000,
+          "RR_int_insp_fail": null,
+          "RR_int_insp_pass": 1651536000000,
+          "RRisValid": "No",
+          "SBL": "003.-21-18.0",
+          "SHAPE": null,
+          "completion_date": 1651622400000,
+          "completion_type_name": "Rental Registry Card Issued",
+          "inspect_period": 1651536000000,
+          "pc_owner": "Eh Kler",
+          "valid_until": 1746316800000,
+          "zip": 13208
+        }
+      ],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-09T21:56:28+00:00",
+      "rental_registry": "2026-12-09T21:56:28+00:00",
+      "unfit_properties": "2026-12-09T21:56:28+00:00",
+      "vacant_properties": "2026-12-09T21:56:28+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-11T21:02:54+00:00",
+      "error": "overpass-api.de: Missing elements in Overpass response; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "003-21-180",
+    "published_at": "2026-12-11T21:02:56+00:00",
+    "review_reasons": [],
+    "title": "113 Arnts Pl"
+  },
+  {
     "address": "519 Wolf St & First North St",
     "ai_analysis": {
       "available": true,
