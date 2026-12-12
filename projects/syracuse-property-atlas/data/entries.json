@@ -1,5 +1,124 @@
 [
   {
+    "address": "156 Ross Pk",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "Rear and side elevations are not fully visible from the street view.",
+        "Assessment is limited to conditions visible in a single street-level viewpoint."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "good",
+        "roof": "fair",
+        "siding_or_facade": "good",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "good",
+        "yard_or_lot": "good"
+      },
+      "confidence": "high",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "single_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "The property is a one-and-a-half-story single-family style dwelling with light siding, a front porch with stairs, an asphalt driveway, and a maintained front yard.",
+      "visible_conditions": [
+        "Exterior siding appears fully intact with no major visible damage from the street view.",
+        "Front porch and entry stairs with metal railings appear intact.",
+        "Shingled roof appears complete without visible structural sagging.",
+        "Front yard lawn is mowed with clear walkways."
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1534",
+        "Median gross rent": "130600",
+        "Median household income": "66250",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "27.6",
+        "Renter-occupied share": "71.7",
+        "Total population": "4042",
+        "Vacancy rate": "4.6"
+      },
+      "name": "Census Tract 4; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000400",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Rental registry: 1 matching record"
+    ],
+    "id": 1184,
+    "image": "images/parcel-001184.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 81589,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.07540360253742,
+    "lon": -76.14399065293902,
+    "open_data": {
+      "code_violations": [],
+      "rental_registry": [
+        {
+          "Latitude": 43.07535677,
+          "Longitude": -76.14403924,
+          "NeedsRR": "Yes",
+          "ObjectId": 936,
+          "PropertyAddress": "156 Ross Pk",
+          "RR_app_received": 1740355200000,
+          "RR_contact_name": "Robert & Assunta Barney",
+          "RR_ext_insp_fail": null,
+          "RR_ext_insp_pass": null,
+          "RR_int_insp_fail": null,
+          "RR_int_insp_pass": null,
+          "RRisValid": "No",
+          "SBL": "005.-03-53.0",
+          "SHAPE": null,
+          "completion_date": -2208902400000,
+          "completion_type_name": null,
+          "inspect_period": 1742169600000,
+          "pc_owner": "Robert Barney",
+          "valid_until": -2208902400000,
+          "zip": 13208
+        }
+      ],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-09T21:56:28+00:00",
+      "rental_registry": "2026-12-09T21:56:28+00:00",
+      "unfit_properties": "2026-12-09T21:56:28+00:00",
+      "vacant_properties": "2026-12-09T21:56:28+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-12T00:34:35+00:00",
+      "error": "overpass-api.de: Missing elements in Overpass response; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "005-03-530",
+    "published_at": "2026-12-12T00:34:37+00:00",
+    "review_reasons": [],
+    "title": "156 Ross Pk"
+  },
+  {
     "address": "113 Arnts Pl",
     "ai_analysis": {
       "available": true,
