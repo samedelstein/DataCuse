@@ -29,7 +29,7 @@ The deployed site is kept Syracuse-focused. Non-Syracuse experiments can remain 
 ## Datacuse MCP Article
 The Datacuse MCP launch article lives at:
 - projects/datacuse-mcp/index.html
-It explains what Datacuse MCP is, what problem it solves, and why MCP is a useful interface for local public data and library workflows.
+It explains what Datacuse MCP is, what problem it solves, and why MCP is a useful interface for local public data and library workflows. The server itself lives at [samedelstein/datacuse-mcp-server](https://github.com/samedelstein/datacuse-mcp-server).
 
 ## Writing and Publishing Stories
 
