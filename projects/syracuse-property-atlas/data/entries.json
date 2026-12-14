@@ -1,5 +1,202 @@
 [
   {
+    "address": "160 Ross Pk",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "Street-level view only; rear elevation and hidden side walls are not visible.",
+        "Specific code violation details mentioned in public records are not discernable from this single perspective."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "good",
+        "roof": "good",
+        "siding_or_facade": "good",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "good",
+        "yard_or_lot": "good"
+      },
+      "confidence": "high",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "single_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "The property is a white light-colored residential structure with a mowed lawn, sculpted shrubs, and a paved driveway.",
+      "visible_conditions": [
+        "White siding appears structurally sound and well maintained from street level.",
+        "Asphalt shingle roof visible on the main structure appears in intact condition.",
+        "Front entry porch and steps show no obvious structural sagging or collapse.",
+        "Lawn is mowed and foundation shrubs are manicured.",
+        "Standard waste containers are parked neatly in the driveway area."
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1534",
+        "Median gross rent": "130600",
+        "Median household income": "66250",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "27.6",
+        "Renter-occupied share": "71.7",
+        "Total population": "4042",
+        "Vacancy rate": "4.6"
+      },
+      "name": "Census Tract 4; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000400",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Rental registry: 1 matching record",
+      "Code violations: 3 matching records"
+    ],
+    "id": 1187,
+    "image": "images/parcel-001187.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 98468,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.07548393683222,
+    "lon": -76.14410681345714,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.07543962,
+          "Longitude": -76.14415903,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 64510,
+          "SBL": "005.-03-54.0",
+          "Vacant": null,
+          "complaint_address": "160 Ross Pk",
+          "complaint_number": "2026-01063",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1777907405000,
+          "inspector_id": 1222,
+          "issued_to": "Ross Park Partners LLC",
+          "issued_to_address": "155 Ross Park",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1771324214520,
+          "status_date": 1782172800000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-43 (a) - Mandatory smoke detectors",
+          "violation_date": 1776179451877,
+          "violation_id": 215885,
+          "violation_number": "2026-05381"
+        },
+        {
+          "Latitude": 43.07543962,
+          "Longitude": -76.14415903,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 64511,
+          "SBL": "005.-03-54.0",
+          "Vacant": null,
+          "complaint_address": "160 Ross Pk",
+          "complaint_number": "2026-01063",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1777907405000,
+          "inspector_id": 1222,
+          "issued_to": "Ross Park Partners LLC",
+          "issued_to_address": "155 Ross Park",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1771324214520,
+          "status_date": 1782172800000,
+          "status_type_name": "Closed",
+          "violation": "2025 PMCNYS - Section 705.1 - Carbon Monoxide Alarms and Detectors",
+          "violation_date": 1776179405363,
+          "violation_id": 215883,
+          "violation_number": "2026-05379"
+        },
+        {
+          "Latitude": 43.07543962,
+          "Longitude": -76.14415903,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 64512,
+          "SBL": "005.-03-54.0",
+          "Vacant": null,
+          "complaint_address": "160 Ross Pk",
+          "complaint_number": "2026-01063",
+          "complaint_type_name": "Rental Registry",
+          "complaint_zip": 13208,
+          "comply_by_date": 1773743720000,
+          "inspector_id": 1222,
+          "issued_to": "Ross Park Partners LLC",
+          "issued_to_address": "155 Ross Park",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1771324214520,
+          "status_date": 1782172800000,
+          "status_type_name": "Closed",
+          "violation": "SPCC-Sec. 27-133 Registration",
+          "violation_date": 1771324520910,
+          "violation_id": 212997,
+          "violation_number": "2026-02487"
+        }
+      ],
+      "rental_registry": [
+        {
+          "Latitude": 43.07543962,
+          "Longitude": -76.14415903,
+          "NeedsRR": "Yes",
+          "ObjectId": 937,
+          "PropertyAddress": "160 Ross Pk",
+          "RR_app_received": 1773705600000,
+          "RR_contact_name": "Ross Park Partners LLC",
+          "RR_ext_insp_fail": null,
+          "RR_ext_insp_pass": 1787616000000,
+          "RR_int_insp_fail": null,
+          "RR_int_insp_pass": 1787616000000,
+          "RRisValid": "Yes",
+          "SBL": "005.-03-54.0",
+          "SHAPE": null,
+          "completion_date": 1788134400000,
+          "completion_type_name": "Rental Registry Card Issued",
+          "inspect_period": 1787616000000,
+          "pc_owner": "Ross Park Partners LLC",
+          "valid_until": 1882828800000,
+          "zip": 13208
+        }
+      ],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-09T21:56:28+00:00",
+      "rental_registry": "2026-12-09T21:56:28+00:00",
+      "unfit_properties": "2026-12-09T21:56:28+00:00",
+      "vacant_properties": "2026-12-09T21:56:28+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-14T12:44:54+00:00",
+      "error": "overpass-api.de: Missing elements in Overpass response; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "005-03-540",
+    "published_at": "2026-12-14T12:44:55+00:00",
+    "review_reasons": [],
+    "title": "160 Ross Pk"
+  },
+  {
     "address": "517 Wolf St To First North St",
     "ai_analysis": {
       "available": true,
