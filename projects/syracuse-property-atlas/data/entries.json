@@ -1,5 +1,127 @@
 [
   {
+    "address": "101 Arnts Pl & Grant Blvd",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "none"
+      ],
+      "condition_scores": {
+        "porch_or_entry": "good",
+        "roof": "good",
+        "siding_or_facade": "good",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "good",
+        "yard_or_lot": "good"
+      },
+      "confidence": "high",
+      "fallback_failures": [
+        {
+          "note": "Gemini vision request failed: HTTP Error 503: Service Unavailable",
+          "provider": "gemini:gemini-3.5-flash"
+        },
+        {
+          "note": "Gemini vision request failed: HTTP Error 503: Service Unavailable",
+          "provider": "gemini:gemini-2.5-flash"
+        }
+      ],
+      "fallback_from": [
+        "gemini:gemini-3.5-flash",
+        "gemini:gemini-2.5-flash"
+      ],
+      "image_annotations": [
+        {
+          "bbox": {
+            "height": 0.71,
+            "width": 0.716,
+            "x": 0.359,
+            "y": 0.352
+          },
+          "confidence": "high",
+          "label": "none",
+          "reason": "no visible issues"
+        }
+      ],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [
+        "none"
+      ],
+      "property_type_guess": "single-family",
+      "provider": "ollama:llava:latest",
+      "summary": "The image depicts a single-family residential property with a two-car garage. The property appears to be well-maintained, with visible landscaping around the home, which suggests that it might be a private residence. The lawn is green and well-trimmed, and there is a small garden area on the side of the home. The windows and siding appear to be in good condition, with no visible signs of damage or neglect. There are no trash bins, vehicles, or personal belongings visible in the yard. There are no visible issues with the structure itself. The overall condition of the property appears to be excellent, suggesting that it is likely well-maintained.",
+      "visible_conditions": [
+        "specific exterior observations visible in the image"
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1686",
+        "Median gross rent": "146700",
+        "Median household income": "51848",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "28.1",
+        "Renter-occupied share": "50.1",
+        "Total population": "3511",
+        "Vacancy rate": "14.7"
+      },
+      "name": "Census Tract 2; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000200",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Image-only flag: none"
+    ],
+    "id": 1200,
+    "image": "images/parcel-001200.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 94468,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.07573542965387,
+    "lon": -76.15637722671467,
+    "open_data": {
+      "code_violations": [],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-17T12:38:14+00:00",
+      "rental_registry": "2026-12-17T12:38:14+00:00",
+      "unfit_properties": "2026-12-17T12:38:14+00:00",
+      "vacant_properties": "2026-12-17T12:38:14+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-17T13:06:09+00:00",
+      "error": "overpass-api.de: HTTP Error 406: Not Acceptable; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "003-21-240",
+    "published_at": "2026-12-17T13:06:40+00:00",
+    "review_reasons": [
+      "Possible image-only issue"
+    ],
+    "title": "101 Arnts Pl & Grant Blvd"
+  },
+  {
     "address": "509 Wolf St",
     "ai_analysis": {
       "available": true,
