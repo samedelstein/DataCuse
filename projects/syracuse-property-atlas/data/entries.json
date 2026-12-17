@@ -1,5 +1,129 @@
 [
   {
+    "address": "200 Ross Pk",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "A utility pole in the immediate foreground partially obstructs the facade view.",
+        "Side and rear elevations of the structure are not visible from this camera angle.",
+        "Known code violation record may relate to non-visible portions of the property, interior conditions, or non-structural issues."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "good",
+        "roof": "good",
+        "siding_or_facade": "good",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "good",
+        "yard_or_lot": "good"
+      },
+      "confidence": "medium",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "single_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "A street-level view showing a single-family house with white siding and a maintained lawn, partially obscured by a foreground utility pole.",
+      "visible_conditions": [
+        "Light-colored siding appears intact from street view",
+        "Shingled roof appears intact without visible structural damage",
+        "Lawn and foundation shrubs appear maintained",
+        "Paved asphalt driveway extending along the side of the property",
+        "Foreground utility pole and overhead wires partially obstruct the view of the structure"
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1534",
+        "Median gross rent": "130600",
+        "Median household income": "66250",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "27.6",
+        "Renter-occupied share": "71.7",
+        "Total population": "4042",
+        "Vacancy rate": "4.6"
+      },
+      "name": "Census Tract 4; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000400",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Code violations: 1 matching record"
+    ],
+    "id": 1198,
+    "image": "images/parcel-001198.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 74773,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.075932054742715,
+    "lon": -76.14445607809866,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.075866,
+          "Longitude": -76.14452938,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 149350,
+          "SBL": "005.-03-58.0",
+          "Vacant": null,
+          "complaint_address": "200 Ross Pk",
+          "complaint_number": "2021-18871",
+          "complaint_type_name": "Property Maintenance-Ext",
+          "complaint_zip": 13208,
+          "comply_by_date": 1626652800000,
+          "inspector_id": 814,
+          "issued_to": "Randal Nellenback",
+          "issued_to_address": "200 Ross Park ",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1625616000000,
+          "status_date": 1626091807000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-72 (f) - Overgrowth",
+          "violation_date": 1626091807000,
+          "violation_id": 114060,
+          "violation_number": "2021-10949"
+        }
+      ],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-09T21:56:28+00:00",
+      "rental_registry": "2026-12-09T21:56:28+00:00",
+      "unfit_properties": "2026-12-09T21:56:28+00:00",
+      "vacant_properties": "2026-12-09T21:56:28+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-16T18:03:24+00:00",
+      "error": "overpass-api.de: HTTP Error 406: Not Acceptable; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "005-03-580",
+    "published_at": "2026-12-16T18:04:35+00:00",
+    "review_reasons": [],
+    "title": "200 Ross Pk"
+  },
+  {
     "address": "103 Arnts Pl",
     "ai_analysis": {
       "available": true,
