@@ -1,5 +1,127 @@
 [
   {
+    "address": "2844 Grant Blvd & Murray Ave",
+    "ai_analysis": {
+      "available": true,
+      "caveats": [
+        "Partial obstruction of the main structure by trees and hedge row from the street view angle.",
+        "Specific details regarding the noted code violation cannot be confirmed visually from this distance."
+      ],
+      "condition_scores": {
+        "porch_or_entry": "unclear",
+        "roof": "fair",
+        "siding_or_facade": "fair",
+        "trash_debris": "none_visible",
+        "vegetation_overgrowth": "none_visible",
+        "windows_doors": "fair",
+        "yard_or_lot": "good"
+      },
+      "confidence": "medium",
+      "image_annotations": [],
+      "needs_human_review": false,
+      "possible_unrecorded_issues": [],
+      "property_type_guess": "single_family",
+      "provider": "gemini:gemini-3.5-flash",
+      "summary": "A two-story residential structure is partially visible set back behind mature trees and managed hedge landscaping.",
+      "visible_conditions": [
+        "Two-story main building with light-colored exterior wall surfacing and gable roof sections.",
+        "Roof appears intact where visible through tree branches.",
+        "Front yard features trimmed hedges, lawn, and young trees.",
+        "Street-level view is partially obstructed by foliage and a foreground utility pole."
+      ],
+      "visible_flags": {
+        "active_construction_visible": "no",
+        "boarded_windows_or_doors": "no",
+        "fire_damage_visible": "no",
+        "structural_damage_visible": "no",
+        "vacancy_signs_visible": "no"
+      }
+    },
+    "census_tract": {
+      "available": true,
+      "county": "067",
+      "metrics": {
+        "Housing units": "1686",
+        "Median gross rent": "146700",
+        "Median household income": "51848",
+        "No vehicle available": "-888888888",
+        "Poverty rate": "28.1",
+        "Renter-occupied share": "50.1",
+        "Total population": "3511",
+        "Vacancy rate": "14.7"
+      },
+      "name": "Census Tract 2; Onondaga County; New York",
+      "source": "2024 ACS 5-year profile",
+      "state": "36",
+      "tract": "000200",
+      "tract_lookup": "Census Geocoder"
+    },
+    "flags": [
+      "Code violations: 1 matching record"
+    ],
+    "id": 1203,
+    "image": "images/parcel-001203.jpg",
+    "image_note": null,
+    "image_quality": {
+      "available": true,
+      "bytes": 127925,
+      "needs_rerun": false,
+      "warnings": []
+    },
+    "lat": 43.07598948968936,
+    "lon": -76.15658851163437,
+    "open_data": {
+      "code_violations": [
+        {
+          "Latitude": 43.07598378,
+          "Longitude": -76.15671633,
+          "Neighborhood": "Court-Woodlawn",
+          "ObjectId": 152596,
+          "SBL": "003.-21-25.0",
+          "Vacant": null,
+          "complaint_address": "2844 Grant Blvd & Murray Ave",
+          "complaint_number": "2020-05876",
+          "complaint_type_name": "Property Maintenance-Ext",
+          "complaint_zip": 13208,
+          "comply_by_date": 1587081600000,
+          "inspector_id": 259,
+          "issued_to": "Heilman Living Trust Harry Heilman Trustee",
+          "issued_to_address": "2844 Grant Blvd & Murray Ave ",
+          "issued_to_city": "Syracuse",
+          "issued_to_zip": "13208",
+          "open_date": 1586390400000,
+          "status_date": 1586444654000,
+          "status_type_name": "Closed",
+          "violation": "SPCC - Section 27-23 (e) Upholstered Furniture",
+          "violation_date": 1586444654000,
+          "violation_id": 93115,
+          "violation_number": "96853"
+        }
+      ],
+      "rental_registry": [],
+      "unfit_properties": [],
+      "vacant_properties": []
+    },
+    "open_data_refreshed_at": {
+      "code_violations": "2026-12-17T12:38:14+00:00",
+      "rental_registry": "2026-12-17T12:38:14+00:00",
+      "unfit_properties": "2026-12-17T12:38:14+00:00",
+      "vacant_properties": "2026-12-17T12:38:14+00:00"
+    },
+    "osm": {
+      "available": false,
+      "checked_at": "2026-12-18T02:03:59+00:00",
+      "error": "overpass-api.de: HTTP Error 406: Not Acceptable; overpass.private.coffee: Expecting value: line 1 column 1 (char 0)",
+      "features": [],
+      "note": "Nearby map data is temporarily unavailable. This does not mean there are no mapped features.",
+      "radius_meters": 60
+    },
+    "parcel_key": "003-21-250",
+    "published_at": "2026-12-18T02:04:29+00:00",
+    "review_reasons": [],
+    "title": "2844 Grant Blvd & Murray Ave"
+  },
+  {
     "address": "507 Wolf St",
     "ai_analysis": {
       "available": true,
