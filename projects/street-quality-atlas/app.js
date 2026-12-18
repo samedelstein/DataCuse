@@ -2,7 +2,10 @@ const state = {
   data: null,
   map: null,
   markers: [],
-  selectedLotId: null
+  selectedLotId: null,
+  pavementLayer: null,
+  pavementIndex: null,
+  pavementLayers: {}
 };
 
 const els = {
@@ -15,6 +18,9 @@ const els = {
   searchResults: document.querySelector("#streetSearchResults"),
   entries: document.querySelector("#streetEntries")
 };
+const pavementToggle = document.querySelector("#officialPavementToggle");
+const pavementYear = document.querySelector("#officialPavementYear");
+const pavementSummary = document.querySelector("#officialPavementSummary");
 
 fetch("results/street_quality.json")
   .then((response) => response.json())
@@ -34,6 +40,7 @@ function render(data) {
   renderSearchResults(data.parcels);
   renderEntries(data.parcels);
   renderMap(data.parcels);
+  loadPavementRatings();
   els.search.addEventListener("input", () => {
     const query = els.search.value.trim().toLowerCase();
     const filtered = data.parcels.filter((parcel) => {
@@ -42,6 +49,211 @@ function render(data) {
     renderSearchResults(filtered);
     renderEntries(filtered.length ? filtered : data.parcels);
   });
+}
+
+function loadPavementRatings() {
+  fetch("results/road_ratings_index.json")
+    .then((response) => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    })
+    .then((index) => {
+      state.pavementIndex = index;
+      renderRatingVisualizations(index);
+      const years = index.years.map((item) => item.year);
+      pavementYear.innerHTML = years.map((year) => `<option value="${year}">${year}</option>`).join("");
+      pavementYear.disabled = years.length === 0;
+      if (years.includes(2025)) pavementYear.value = "2025";
+      else if (years.length) pavementYear.value = String(years[0]);
+      updatePavementLayer(false);
+    })
+    .catch((error) => {
+      pavementToggle.disabled = true;
+      pavementYear.disabled = true;
+      pavementToggle.parentElement.textContent = `Road rating data unavailable (${error.message})`;
+    });
+  pavementToggle.addEventListener("change", () => updatePavementLayer(pavementToggle.checked));
+  pavementYear.addEventListener("change", () => updatePavementLayer(pavementToggle.checked));
+}
+
+function renderRatingVisualizations(index) {
+  const editions = index.years.flatMap((edition) => edition.sources.map((source) => ({ ...source, year: edition.year })));
+  const chartEditions = editions.filter((item) => !item.duplicate_of);
+  renderRatingTrend(chartEditions);
+  renderRatingMix(chartEditions);
+}
+
+function renderRatingTrend(editions) {
+  const colors = {
+    "City archive": "#28634a",
+    "SMTC": "#f76900",
+    "City portal": "#2474a6",
+    "City 2021 layer": "#7651a8"
+  };
+  const legend = document.querySelector("#ratingTrendLegend");
+  legend.innerHTML = Object.entries(colors).map(([name, color]) => `<span><i style="background:${color}"></i>${escapeHtml(name)}</span>`).join("");
+
+  const groups = new Map();
+  editions.filter((item) => item.mean_rating !== null && item.mean_rating !== undefined).forEach((item) => {
+    const group = ratingSeries(item.source_key);
+    groups.set(group, [...(groups.get(group) || []), item]);
+  });
+  const width = 900;
+  const height = 320;
+  const left = 55;
+  const right = 25;
+  const top = 22;
+  const bottom = 45;
+  const plotWidth = width - left - right;
+  const plotHeight = height - top - bottom;
+  const x = (year) => left + ((year - 2000) / 25) * plotWidth;
+  const y = (rating) => top + ((10 - rating) / 10) * plotHeight;
+  const parts = [`<svg class="rating-chart-svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="Average road rating by source and year, excluding unrated scores">`];
+  for (let tick = 0; tick <= 10; tick += 2) {
+    const py = y(tick);
+    parts.push(`<line x1="${left}" y1="${py}" x2="${width - right}" y2="${py}" stroke="#dce1e4" stroke-width="1"/>`);
+    parts.push(`<text x="${left - 12}" y="${py + 4}" text-anchor="end">${tick}</text>`);
+  }
+  [2000, 2005, 2010, 2015, 2020, 2025].forEach((year) => {
+    const px = x(year);
+    parts.push(`<line x1="${px}" y1="${top}" x2="${px}" y2="${height - bottom}" stroke="#edf0f2" stroke-width="1"/>`);
+    parts.push(`<text x="${px}" y="${height - 15}" text-anchor="middle">${year}</text>`);
+  });
+  parts.push(`<text x="16" y="${top + plotHeight / 2}" text-anchor="middle" transform="rotate(-90 16 ${top + plotHeight / 2})">Mean score</text>`);
+  for (const [name, rows] of groups) {
+    rows.sort((a, b) => a.year - b.year);
+    const color = colors[name];
+    if (rows.length > 1) {
+      const points = rows.map((row) => `${x(row.year)},${y(row.mean_rating)}`).join(" ");
+      const dash = name === "City portal" ? ` stroke-dasharray="7 5"` : "";
+      parts.push(`<polyline points="${points}" fill="none" stroke="${color}" stroke-width="3"${dash}/>`);
+    }
+    rows.forEach((row) => {
+      const title = `${row.title} ${row.year}: mean ${Number(row.mean_rating).toFixed(2)} from ${row.rated_count.toLocaleString()} rated records`;
+      parts.push(`<circle cx="${x(row.year)}" cy="${y(row.mean_rating)}" r="5" fill="${color}"><title>${escapeHtml(title)}</title></circle>`);
+    });
+  }
+  parts.push("</svg>");
+  document.querySelector("#ratingTrendChart").innerHTML = parts.join("");
+}
+
+function renderRatingMix(editions) {
+  const bands = [
+    { key: "1-5", label: "1–5", color: "#d64545" },
+    { key: "6", label: "6", color: "#e8a52b" },
+    { key: "7-8", label: "7–8", color: "#4e9b69" },
+    { key: "9-10", label: "9–10", color: "#167c80" },
+    { key: "0", label: "0 / unrated", color: "#8b9298" }
+  ];
+  document.querySelector("#ratingMixLegend").innerHTML = bands.map((band) => `<span><i style="background:${band.color}"></i>${band.label}</span>`).join("");
+  const rows = [...editions].sort((a, b) => a.year - b.year || a.source_key.localeCompare(b.source_key));
+  const width = 980;
+  const rowHeight = 24;
+  const height = Math.max(80, rows.length * rowHeight + 30);
+  const labelWidth = 210;
+  const barWidth = width - labelWidth - 45;
+  const parts = [`<svg class="rating-chart-svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="Share of records in rating score bands by source edition">`];
+  rows.forEach((row, index) => {
+    const py = 20 + index * rowHeight;
+    const sourceLabel = ratingSource(row.source_key);
+    parts.push(`<text x="0" y="${py + 12}">${row.year} · ${escapeHtml(sourceLabel)}</text>`);
+    let offset = 0;
+    const counts = row.score_bands || {};
+    bands.forEach((band) => {
+      const count = Number(counts[band.key] || 0);
+      if (!count || !row.count) return;
+      const segmentWidth = (count / row.count) * barWidth;
+      const pct = (count / row.count * 100).toFixed(1);
+      parts.push(`<rect x="${labelWidth + offset}" y="${py}" width="${segmentWidth}" height="15" fill="${band.color}"><title>${escapeHtml(row.title)} ${row.year} · ${band.label}: ${count.toLocaleString()} (${pct}%)</title></rect>`);
+      offset += segmentWidth;
+    });
+    const scored = bands.reduce((sum, band) => sum + Number(counts[band.key] || 0), 0);
+    const missing = Math.max(0, row.count - scored);
+    if (missing) {
+      const segmentWidth = (missing / row.count) * barWidth;
+      parts.push(`<rect x="${labelWidth + offset}" y="${py}" width="${segmentWidth}" height="15" fill="#d8dde0"><title>${escapeHtml(row.title)} ${row.year} · no score: ${missing.toLocaleString()}</title></rect>`);
+    }
+  });
+  parts.push("</svg>");
+  document.querySelector("#ratingMixChart").innerHTML = parts.join("");
+}
+
+function ratingSeries(sourceKey) {
+  if (sourceKey.startsWith("city-legacy-")) return "City archive";
+  if (sourceKey.startsWith("smtc-")) return "SMTC";
+  if (sourceKey === "city-2021") return "City 2021 layer";
+  return "City portal";
+}
+
+function ratingSource(sourceKey) {
+  if (sourceKey.startsWith("city-legacy-")) return "City archive";
+  if (sourceKey.startsWith("smtc-")) return "SMTC";
+  if (sourceKey === "city-2021") return "City 2021 layer";
+  return "City layer";
+}
+
+function updatePavementLayer(fitToLayer) {
+  if (!state.pavementIndex || !state.map) return;
+  if (state.pavementLayer) state.map.removeLayer(state.pavementLayer);
+  const year = Number(pavementYear.value);
+  const edition = state.pavementIndex.years.find((item) => item.year === year);
+  if (!edition) return;
+  const sourceLabels = edition.sources.map((source) => source.duplicate_of
+    ? `${source.title} duplicates ${source.duplicate_of}`
+    : `${source.title} (${source.count.toLocaleString()} records)`).join("; ");
+  pavementSummary.textContent = `${year}: ${edition.count.toLocaleString()} source rows, ${edition.map_feature_count.toLocaleString()} distinct map features. ${sourceLabels}`;
+  state.pavementLayer = state.pavementLayers[year];
+  if (!state.pavementLayer && !pavementToggle.checked) return;
+  if (!state.pavementLayer) {
+    pavementSummary.textContent = `${year}: loading ${edition.count.toLocaleString()} rating records...`;
+    fetch(`results/${edition.file}`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((geojson) => {
+        if (Number(pavementYear.value) !== year) return;
+        state.pavementLayer = createPavementLayer(geojson, year);
+        state.pavementLayers[year] = state.pavementLayer;
+        showPavementLayer(fitToLayer);
+      })
+      .catch((error) => {
+        pavementSummary.textContent = `${year} road rating data could not be loaded: ${error.message}`;
+      });
+    return;
+  }
+  showPavementLayer(fitToLayer);
+}
+
+function createPavementLayer(geojson, year) {
+  return L.geoJSON(geojson, {
+    style: (feature) => ({ color: ratingColor(feature.properties?.rating), weight: 5, opacity: 0.8 }),
+    onEachFeature: (feature, layer) => {
+      const p = feature.properties || {};
+      const segment = [p.segment_start, p.segment_end].filter(Boolean).join(" to ");
+      layer.bindPopup(`<strong>${escapeHtml(p.street_name || "Road segment")}</strong><p>${escapeHtml(p.source_title || `Road ratings ${year}`)}: ${escapeHtml(p.rating ?? "unrated")}${p.rating_category ? ` (${escapeHtml(p.rating_category)})` : ""}</p>${segment ? `<small>${escapeHtml(segment)}</small>` : ""}`);
+    }
+  });
+}
+
+function showPavementLayer(fitToLayer) {
+  if (pavementToggle.checked) {
+    state.pavementLayer.addTo(state.map);
+    if (fitToLayer) {
+      const bounds = state.pavementLayer.getBounds();
+      if (bounds.isValid()) state.map.fitBounds(bounds, { padding: [30, 30], maxZoom: 13 });
+    }
+  }
+}
+
+function ratingColor(value) {
+  const rating = Number(value);
+  if (rating === 0 || !Number.isFinite(rating)) return "#777777";
+  if (rating <= 3) return "#9d1c20";
+  if (rating <= 5) return "#d64545";
+  if (rating === 6) return "#e8a52b";
+  if (rating <= 8) return "#4e9b69";
+  return "#167c80";
 }
 
 function renderStats(data) {

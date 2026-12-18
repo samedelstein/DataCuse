@@ -26,6 +26,16 @@
     .latest-card .mini-meta strong { display: block; font-family: "Space Grotesk", Inter, sans-serif; font-size: 1.7rem; }
     .loading-card { padding: 22px; color: var(--muted); }
     .street-list-button.is-active { border-color: var(--orange); background: #fff; }
+    .rating-summary { margin: 12px 0; color: var(--muted); font-size: .9rem; line-height: 1.6; }
+    .rating-chart-card { margin-top: 18px; padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    .rating-chart-card h3 { margin: 0 0 8px; font-family: "Space Grotesk", Inter, sans-serif; }
+    .rating-chart-note { color: var(--muted); font-size: .88rem; line-height: 1.5; }
+    .rating-chart-scroll { max-height: 540px; overflow: auto; }
+    .rating-chart-svg { display: block; width: 100%; min-width: 760px; height: auto; }
+    .rating-chart-svg text { font: 12px Inter, Arial, sans-serif; fill: #45515b; }
+    .rating-chart-legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 8px 0 14px; font-size: .82rem; }
+    .rating-chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .rating-chart-legend i { width: 12px; height: 12px; border-radius: 2px; display: inline-block; }
     @media (max-width: 760px) { .street-photo-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
@@ -38,6 +48,7 @@
     <div class="nav-links">
       <a href="#latest">Latest</a>
       <a href="#map">Map</a>
+      <a href="#ratings">Rating history</a>
       <a href="#entries">Street views</a>
       <a href="#method">Method</a>
       <a href="../syracuse-property-atlas/">Property Atlas</a>
@@ -69,6 +80,26 @@
   </header>
 
   <main>
+    <section class="section" id="ratings">
+      <div class="section-heading">
+        <p class="eyebrow">Road rating history</p>
+        <h2>What the collected ratings show.</h2>
+        <p>Older City records, newer SMTC ratings, and the separate City 2021 layer stay identified by source. The charts count recorded features; they are not mileage-weighted.</p>
+      </div>
+      <article class="rating-chart-card">
+        <h3>Mean recorded score by year</h3>
+        <p class="rating-chart-note">Mean of scores greater than 0; unrated 0s are excluded. Each source series is drawn separately because source fields and assessment practices changed.</p>
+        <div class="rating-chart-legend" id="ratingTrendLegend"></div>
+        <div class="rating-chart-scroll" id="ratingTrendChart" aria-label="Line chart showing average road ratings by source and year">Loading rating history...</div>
+      </article>
+      <article class="rating-chart-card">
+        <h3>Score mix by source edition</h3>
+        <p class="rating-chart-note">Each bar shows the share of records in broad numeric bands. Hover a segment for its count. Bands are descriptive and do not harmonize the source rating methods.</p>
+        <div class="rating-chart-legend" id="ratingMixLegend"></div>
+        <div class="rating-chart-scroll" id="ratingMixChart" aria-label="Stacked bar chart showing rating score bands for each source edition">Loading score mix...</div>
+      </article>
+    </section>
+
     <section class="section atlas-tools" id="map">
       <div class="section-heading">
         <p class="eyebrow">Atlas map</p>
@@ -87,6 +118,14 @@
           <div class="layer-filter" id="featureSummary" aria-label="Detected feature summary">
             <label><input type="checkbox" checked disabled> Loading feature summary</label>
           </div>
+          <div class="layer-filter" aria-label="Official pavement rating layer">
+            <label><input id="officialPavementToggle" type="checkbox"> Show road rating layer</label>
+            <label for="officialPavementYear">Rating year</label>
+            <select id="officialPavementYear" aria-label="Road rating year" disabled></select>
+          </div>
+          <p class="rating-summary" id="officialPavementSummary">Loading official pavement rating counts...</p>
+          <p><a href="results/pavement_ratings.csv" download>Download all imported road ratings (CSV)</a></p>
+          <p class="sample-note">The 2019–2025 SMTC layers use the NYSDOT scale: 9–10 excellent, 7–8 good, 6 fair, 1–5 poor, and 0 unrated. Older City block ratings and the separate 2021 layer are labeled by source. These records are separate from Street View assessments. <a href="https://www.arcgis.com/home/item.html?id=35957e70f04747d592ed26e1e77ed751" target="_blank" rel="noopener">SMTC pavement map and source details</a></p>
           <div class="progress-bar" aria-label="Street quality processing progress"><span id="progressFill" style="width: 0%"></span></div>
           <p id="progressText"><strong>0</strong> captured street-facing images loaded.</p>
           <div id="streetSearchResults" class="search-results" aria-live="polite"></div>

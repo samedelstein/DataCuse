@@ -1,0 +1,638 @@
+{
+  "generated_at": null,
+  "years": [
+    {
+      "year": 2025,
+      "count": 3675,
+      "mapped_count": 3675,
+      "map_feature_count": 3675,
+      "file": "road_ratings_2025.geojson",
+      "sources": [
+        {
+          "source_key": "smtc-2025",
+          "title": "Syracuse Pavement Ratings (2025)",
+          "method": "SMTC / NYSDOT segment rating",
+          "count": 3675,
+          "mapped_count": 3675,
+          "rated_count": 3613,
+          "score_bands": {
+            "0": 62,
+            "1-5": 593,
+            "6": 745,
+            "7-8": 1263,
+            "9-10": 1012
+          },
+          "mean_rating": 7.256
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "count": 3675,
+      "mapped_count": 3675,
+      "map_feature_count": 3675,
+      "file": "road_ratings_2024.geojson",
+      "sources": [
+        {
+          "source_key": "smtc-2024",
+          "title": "Syracuse Pavement Ratings (2024)",
+          "method": "SMTC / NYSDOT segment rating",
+          "count": 3675,
+          "mapped_count": 3675,
+          "rated_count": 3627,
+          "score_bands": {
+            "0": 48,
+            "1-5": 658,
+            "6": 860,
+            "7-8": 1039,
+            "9-10": 1070
+          },
+          "mean_rating": 7.128
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "count": 3675,
+      "mapped_count": 3675,
+      "map_feature_count": 3675,
+      "file": "road_ratings_2023.geojson",
+      "sources": [
+        {
+          "source_key": "smtc-2023",
+          "title": "Syracuse Pavement Ratings (2023)",
+          "method": "SMTC / NYSDOT segment rating",
+          "count": 3675,
+          "mapped_count": 3675,
+          "rated_count": 3635,
+          "score_bands": {
+            "0": 40,
+            "1-5": 680,
+            "6": 766,
+            "7-8": 1377,
+            "9-10": 812
+          },
+          "mean_rating": 6.989
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "count": 3675,
+      "mapped_count": 3675,
+      "map_feature_count": 3675,
+      "file": "road_ratings_2022.geojson",
+      "sources": [
+        {
+          "source_key": "smtc-2022",
+          "title": "Syracuse Pavement Ratings (2022)",
+          "method": "SMTC / NYSDOT segment rating",
+          "count": 3675,
+          "mapped_count": 3675,
+          "rated_count": 3644,
+          "score_bands": {
+            "0": 31,
+            "1-5": 653,
+            "6": 680,
+            "7-8": 1377,
+            "9-10": 934
+          },
+          "mean_rating": 7.186
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "count": 7350,
+      "mapped_count": 7350,
+      "map_feature_count": 3675,
+      "file": "road_ratings_2021.geojson",
+      "sources": [
+        {
+          "source_key": "smtc-2021",
+          "title": "Pavement Ratings (2021)",
+          "method": "SMTC / NYSDOT segment rating",
+          "count": 3675,
+          "mapped_count": 3675,
+          "rated_count": 3646,
+          "score_bands": {
+            "0": 29,
+            "1-5": 870,
+            "6": 921,
+            "7-8": 1360,
+            "9-10": 495
+          },
+          "mean_rating": 6.651
+        },
+        {
+          "source_key": "city-2021",
+          "title": "2021 Road Rating",
+          "method": "City road rating (separate layer; method to confirm)",
+          "count": 3675,
+          "mapped_count": 3675,
+          "rated_count": 3646,
+          "score_bands": {
+            "0": 29,
+            "1-5": 870,
+            "6": 921,
+            "7-8": 1360,
+            "9-10": 495
+          },
+          "mean_rating": 6.651,
+          "duplicate_of": "smtc-2021"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "count": 3675,
+      "mapped_count": 3675,
+      "map_feature_count": 3675,
+      "file": "road_ratings_2020.geojson",
+      "sources": [
+        {
+          "source_key": "smtc-2020",
+          "title": "Pavement Ratings (2020)",
+          "method": "SMTC / NYSDOT segment rating",
+          "count": 3675,
+          "mapped_count": 3675,
+          "rated_count": 3638,
+          "score_bands": {
+            "0": 37,
+            "1-5": 839,
+            "6": 841,
+            "7-8": 1279,
+            "9-10": 679
+          },
+          "mean_rating": 6.808
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "count": 3754,
+      "mapped_count": 3754,
+      "map_feature_count": 3754,
+      "file": "road_ratings_2019.geojson",
+      "sources": [
+        {
+          "source_key": "smtc-2019",
+          "title": "Syracuse Pavement Ratings (2019)",
+          "method": "SMTC / NYSDOT segment rating",
+          "count": 3754,
+          "mapped_count": 3754,
+          "rated_count": 3704,
+          "score_bands": {
+            "0": 50,
+            "1-5": 821,
+            "6": 983,
+            "7-8": 1450,
+            "9-10": 450
+          },
+          "mean_rating": 6.677
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "count": 4854,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2017.geojson",
+      "sources": [
+        {
+          "source_key": "city-2017",
+          "title": "Road Ratings (2017)",
+          "method": "City DPW block rating",
+          "count": 4854,
+          "mapped_count": 0,
+          "rated_count": 4854,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1820,
+            "6": 1435,
+            "7-8": 1340,
+            "9-10": 259
+          },
+          "mean_rating": 5.993
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "count": 9710,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2015.geojson",
+      "sources": [
+        {
+          "source_key": "city-2015",
+          "title": "Road Ratings (2015)",
+          "method": "City DPW block rating",
+          "count": 4846,
+          "mapped_count": 0,
+          "rated_count": 4846,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1836,
+            "6": 1449,
+            "7-8": 1347,
+            "9-10": 214
+          },
+          "mean_rating": 5.946
+        },
+        {
+          "source_key": "city-legacy-2015",
+          "title": "Road Ratings 2015 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4864,
+          "mapped_count": 0,
+          "rated_count": 4846,
+          "score_bands": {
+            "0": 2,
+            "1-5": 1836,
+            "6": 1449,
+            "7-8": 1347,
+            "9-10": 214
+          },
+          "mean_rating": 5.946
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "count": 4886,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2014.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2014",
+          "title": "Road Ratings 2014 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4886,
+          "mapped_count": 0,
+          "rated_count": 4868,
+          "score_bands": {
+            "0": 2,
+            "1-5": 1919,
+            "6": 1387,
+            "7-8": 1377,
+            "9-10": 185
+          },
+          "mean_rating": 5.898
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "count": 4886,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2013.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2013",
+          "title": "Road Ratings 2013 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4886,
+          "mapped_count": 0,
+          "rated_count": 4870,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1878,
+            "6": 1222,
+            "7-8": 1481,
+            "9-10": 289
+          },
+          "mean_rating": 5.954
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "count": 4889,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2012.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2012",
+          "title": "Road Ratings 2012 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4889,
+          "mapped_count": 0,
+          "rated_count": 4873,
+          "score_bands": {
+            "0": 0,
+            "1-5": 2005,
+            "6": 1164,
+            "7-8": 1411,
+            "9-10": 293
+          },
+          "mean_rating": 5.845
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "count": 4889,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2011.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2011",
+          "title": "Road Ratings 2011 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4889,
+          "mapped_count": 0,
+          "rated_count": 4871,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1846,
+            "6": 1282,
+            "7-8": 1457,
+            "9-10": 286
+          },
+          "mean_rating": 5.941
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "count": 4890,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2010.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2010",
+          "title": "Road Ratings 2010 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4890,
+          "mapped_count": 0,
+          "rated_count": 4872,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1455,
+            "6": 1333,
+            "7-8": 1765,
+            "9-10": 319
+          },
+          "mean_rating": 6.27
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "count": 4886,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2009.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2009",
+          "title": "Road Ratings 2009 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4886,
+          "mapped_count": 0,
+          "rated_count": 4866,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1336,
+            "6": 1349,
+            "7-8": 1821,
+            "9-10": 360
+          },
+          "mean_rating": 6.41
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "count": 4886,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2008.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2008",
+          "title": "Road Ratings 2008 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4886,
+          "mapped_count": 0,
+          "rated_count": 4863,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1302,
+            "6": 1278,
+            "7-8": 1877,
+            "9-10": 406
+          },
+          "mean_rating": 6.466
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "count": 4871,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2007.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2007",
+          "title": "Road Ratings 2007 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4871,
+          "mapped_count": 0,
+          "rated_count": 4853,
+          "score_bands": {
+            "0": 0,
+            "1-5": 977,
+            "6": 1257,
+            "7-8": 2039,
+            "9-10": 580
+          },
+          "mean_rating": 6.764
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "count": 4868,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2006.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2006",
+          "title": "Road Ratings 2006 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4868,
+          "mapped_count": 0,
+          "rated_count": 4853,
+          "score_bands": {
+            "0": 0,
+            "1-5": 943,
+            "6": 1168,
+            "7-8": 1974,
+            "9-10": 768
+          },
+          "mean_rating": 6.912
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "count": 4869,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2005.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2005",
+          "title": "Road Ratings 2005 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4869,
+          "mapped_count": 0,
+          "rated_count": 4854,
+          "score_bands": {
+            "0": 0,
+            "1-5": 945,
+            "6": 1146,
+            "7-8": 1980,
+            "9-10": 783
+          },
+          "mean_rating": 6.927
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "count": 4862,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2004.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2004",
+          "title": "Road Ratings 2004 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4862,
+          "mapped_count": 0,
+          "rated_count": 4845,
+          "score_bands": {
+            "0": 0,
+            "1-5": 883,
+            "6": 1056,
+            "7-8": 1940,
+            "9-10": 966
+          },
+          "mean_rating": 7.12
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "count": 4848,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2003.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2003",
+          "title": "Road Ratings 2003 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4848,
+          "mapped_count": 0,
+          "rated_count": 4827,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1048,
+            "6": 1237,
+            "7-8": 1803,
+            "9-10": 739
+          },
+          "mean_rating": 6.807
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "count": 4842,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2002.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2002",
+          "title": "Road Ratings 2002 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4842,
+          "mapped_count": 0,
+          "rated_count": 4822,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1130,
+            "6": 1272,
+            "7-8": 1841,
+            "9-10": 579
+          },
+          "mean_rating": 6.617
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "count": 4841,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2001.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2001",
+          "title": "Road Ratings 2001 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4841,
+          "mapped_count": 0,
+          "rated_count": 4824,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1203,
+            "6": 1210,
+            "7-8": 1965,
+            "9-10": 446
+          },
+          "mean_rating": 6.572
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "count": 4744,
+      "mapped_count": 0,
+      "map_feature_count": 0,
+      "file": "road_ratings_2000.geojson",
+      "sources": [
+        {
+          "source_key": "city-legacy-2000",
+          "title": "Road Ratings 2000 (Roads Challenge archive)",
+          "method": "City DPW historical block rating",
+          "count": 4744,
+          "mapped_count": 0,
+          "rated_count": 4718,
+          "score_bands": {
+            "0": 0,
+            "1-5": 1112,
+            "6": 1236,
+            "7-8": 1913,
+            "9-10": 457
+          },
+          "mean_rating": 6.603
+        }
+      ]
+    }
+  ]
+}
